@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact — Cabinet Lorne, Expert Forestier</title>
+<meta name="description" content="Contactez le Cabinet Lorne au Mans (Sarthe) pour un premier échange confidentiel sur votre patrimoine forestier." />
+<meta name="theme-color" content="#1a2e1f" />
+
+<link rel="icon" type="image/png" href="../images/favicon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" as="image" href="../images/photos/chemin-foret.jpg" />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..500,0..100;1,9..144,300..500,0..100&family=Cormorant+Garamond:ital,wght@0,300..500;1,300..500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="../css/style.css" />
+<link rel="stylesheet" href="../css/pages.css" />
+</head>
+<body>
+
+<header class="site-header is-transparent">
+  <div class="container nav-wrap">
+    <a href="../index.html" class="site-logo" aria-label="Cabinet Lorne – Accueil">
+      <img src="../images/logo.png" alt="Cabinet Lorne - Expert Forestier" class="site-logo-img logo-dark" />
+      <img src="../images/logo-light.png" alt="" class="site-logo-img logo-light" aria-hidden="true" />
+    </a>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="../index.html" class="nav-link">Accueil</a></li>
+        <li><a href="cabinet.html" class="nav-link">Le Cabinet</a></li>
+        <li><a href="gestion.html" class="nav-link">Gestion</a></li>
+        <li><a href="expertise.html" class="nav-link">Expertise</a></li>
+        <li><a href="conseil.html" class="nav-link">Conseil</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section class="page-hero" style="min-height:50vh;">
+  <div class="page-hero-media">
+    <img src="../images/photos/chemin-foret.jpg" alt="Chemin forestier" />
+  </div>
+  <div class="page-hero-content">
+    <h1 class="page-hero-title">Parlons de <em>votre forêt.</em></h1>
+    <p class="page-hero-sub">
+      Un premier échange confidentiel, sans engagement. Nos experts vous répondent sous 48 heures ouvrées.
+    </p>
+  </div>
+</section>
+
+<section class="section contact-section">
+  <div class="container">
+    <div class="contact-grid">
+      <div data-animate>
+        <span class="eyebrow">Formulaire</span>
+        <h2 class="display" style="margin:1.5rem 0 2.5rem;">Écrivez-nous.</h2>
+
+        <!-- IMPORTANT: remplacer action="#" par votre URL Formspree ou Getform -->
+        <form class="contact-form" action="#" method="POST" novalidate>
+          <div class="contact-form-row">
+            <div class="form-field">
+              <label for="firstname">Prénom <span class="required">*</span></label>
+              <input type="text" id="firstname" name="firstname" required placeholder="Votre prénom" />
+            </div>
+            <div class="form-field">
+              <label for="lastname">Nom <span class="required">*</span></label>
+              <input type="text" id="lastname" name="lastname" required placeholder="Votre nom" />
+            </div>
+          </div>
+
+          <div class="contact-form-row">
+            <div class="form-field">
+              <label for="email">Email <span class="required">*</span></label>
+              <input type="email" id="email" name="email" required placeholder="vous@exemple.fr" />
+            </div>
+            <div class="form-field">
+              <label for="phone">Téléphone</label>
+              <input type="tel" id="phone" name="phone" placeholder="06 00 00 00 00" />
+            </div>
+          </div>
+
+          <div class="form-field"><div class="form-field">
+              <label for="subject">Votre demande <span class="required">*</span></label>
+              <select id="subject" name="subject" required>
+                <option value="">— Choisissez un sujet —</option>
+                <option value="gestion">Gestion forestière</option>
+                <option value="expertise">L'expertise forestière</option>
+                <option value="conseil">Conseil juridique &amp; fiscal</option>
+                <option value="acquisition">Projet d'acquisition</option>
+                <option value="autre">Autre demande</option>
+              </select>
+            </div></div></div>
+
+          <div class="form-field">
+            <label for="message">Votre message <span class="required">*</span></label>
+            <textarea id="message" name="message" required placeholder="Décrivez votre situation, vos questions ou le projet sur lequel vous souhaitez être accompagné…"></textarea>
+          </div>
+
+          <label class="form-consent">
+            <input type="checkbox" required />
+            <span>J'accepte que mes données soient utilisées pour traiter ma demande, conformément à la <a href="#">politique de confidentialité</a>. Aucune communication commerciale ne sera effectuée.</span>
+          </label>
+
+          <div class="form-status" role="status" aria-live="polite"></div>
+
+          <div>
+            <button type="submit" class="btn btn-primary">
+              Envoyer mon message <span class="btn-arrow"></span>
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <aside class="contact-aside" data-animate>
+        <h3>Le <em>cabinet</em> en bref.</h3>
+        <div class="contact-info">
+          <div class="contact-info-item">
+            <svg class="contact-info-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 4c-5 0-9 4-9 9 0 6 9 15 9 15s9-9 9-15c0-5-4-9-9-9z"/>
+              <circle cx="16" cy="13" r="3"/>
+            </svg>
+            <div class="contact-info-text">
+              <strong>Adresse</strong>
+              <p>6 Avenue Pierre Mendès France<br />72000 Le Mans</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <svg class="contact-info-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M27 22c0 3-2 5-5 5C13 27 5 19 5 10c0-3 2-5 5-5l3 7-3 2c1 4 4 7 8 8l2-3z"/>
+            </svg>
+            <div class="contact-info-text">
+              <strong>Téléphone</strong>
+              <a href="tel:+33243621360">02 43 62 13 60</a>
+              
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <svg class="contact-info-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="4" y="7" width="24" height="18" rx="1"/>
+              <path d="M4 9l12 9 12-9"/>
+            </svg>
+            <div class="contact-info-text">
+              <strong>Email</strong>
+              <a href="mailto:edwardlorne@cabinet-lorne.fr">edwardlorne@cabinet-lorne.fr</a><br />
+              <a href="mailto:fabienlorne@cabinet-lorne.fr">fabienlorne@cabinet-lorne.fr</a>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <svg class="contact-info-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="16" cy="16" r="12"/>
+              <path d="M16 8v8l6 3"/>
+            </svg>
+            <div class="contact-info-text">
+              <strong>Horaires</strong>
+              <p>Du lundi au vendredi<br />9h00 — 12h00 · 14h00 — 18h00<br /><em style="opacity:0.7;">Sur rendez-vous</em></p>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <img src="../images/logo-light.png" alt="Cabinet Lorne" />
+        
+      </div>
+      <div class="footer-col">
+        <h4>Accueil</h4>
+        <ul>
+          <li><a href="../index.html">Page d'accueil</a></li>
+          <li><a href="cabinet.html">Le cabinet</a></li>
+          <li><a href="gestion.html">Gestion</a></li>
+          <li><a href="expertise.html">L'expertise forestière</a></li>
+          <li><a href="conseil.html">Conseil</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-contact">
+        <h4>Contact</h4>
+        <ul>
+          <li><strong>Adresse</strong>6 Avenue Pierre Mendès France<br />72000 Le Mans</li>
+          <li><strong>Téléphone</strong>02 43 62 13 60</li>
+          <li><strong>Email</strong>edwardlorne@cabinet-lorne.fr</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Accréditations</h4>
+        <ul>
+          <li>Membres CNEFAF</li>
+          <li>Compagnie Nationale des Ingénieurs, Experts Forestiers et Experts en Bois</li>
+          <li>Membre Pro Silva (Anthony Barel)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-bottom-left">
+        <span class="footer-gfao">GFAO<sup class="footer-copy">©</sup></span>
+        <span class="footer-corp">S.E.L.A.R.L. Cabinet Lorne · RCS Le Mans 451 877 229 · TVA FR 514 518 772 29</span>
+      </div>
+      <div class="footer-bottom-right">
+        <a href="#">Mentions légales</a> · <a href="#">Politique de confidentialité</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
